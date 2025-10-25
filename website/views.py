@@ -1,0 +1,1 @@
+# To store all the main views or URL end-points for the actual functioning of front end
